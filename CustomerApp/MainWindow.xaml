@@ -1,0 +1,23 @@
+﻿<Window x:Class="CustomerApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CustomerApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel   Background="BlanchedAlmond" Width="200" Height="200">
+        <TextBlock Text="Name"/>
+        <TextBox x:Name="txtname"/>
+        <TextBlock Text="Email"/>
+        <TextBox x:Name="txtemail"/>
+        <TextBlock Text="Age"/>
+        <TextBox x:Name="txtage"/>
+        <StackPanel HorizontalAlignment="Center">
+            <Button Content="AddCustomer" Background="Green" Foreground="White" Height="30" Click="Button_Click" Margin="10" Width="80" HorizontalAlignment="Left"/>
+            <Button Content="Cancel" Background="Green" Foreground="White" Height="30" Margin="10" />
+
+        </StackPanel>
+
+    </StackPanel>
+</Window>

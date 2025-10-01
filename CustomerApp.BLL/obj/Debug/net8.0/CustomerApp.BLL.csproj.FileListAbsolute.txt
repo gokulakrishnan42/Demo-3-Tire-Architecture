@@ -1,0 +1,17 @@
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.BLL.deps.json
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.BLL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.BLL.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.DAL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.Model.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.DAL.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\bin\Debug\net8.0\CustomerApp.Model.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.AssemblyInfo.cs
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\Customer.53FC4043.Up2Date
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\refint\CustomerApp.BLL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\CustomerApp.BLL.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.BLL\obj\Debug\net8.0\ref\CustomerApp.BLL.dll

@@ -1,0 +1,12 @@
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\bin\Debug\net8.0\CustomerApp.Model.deps.json
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\bin\Debug\net8.0\CustomerApp.Model.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\bin\Debug\net8.0\CustomerApp.Model.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.AssemblyInfo.cs
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\refint\CustomerApp.Model.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\CustomerApp.Model.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.Model\obj\Debug\net8.0\ref\CustomerApp.Model.dll

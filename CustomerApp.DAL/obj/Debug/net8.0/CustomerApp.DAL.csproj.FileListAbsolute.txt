@@ -1,0 +1,15 @@
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\bin\Debug\net8.0\CustomerApp.DAL.deps.json
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\bin\Debug\net8.0\CustomerApp.DAL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\bin\Debug\net8.0\CustomerApp.DAL.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\bin\Debug\net8.0\CustomerApp.Model.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\bin\Debug\net8.0\CustomerApp.Model.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.AssemblyInfo.cs
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\Customer.64E137C5.Up2Date
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\refint\CustomerApp.DAL.dll
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\CustomerApp.DAL.pdb
+C:\Users\DELL\source\repos\CustomerApp\CustomerApp.DAL\obj\Debug\net8.0\ref\CustomerApp.DAL.dll
